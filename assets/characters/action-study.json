@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "approvedOn": "2026-12-03",
+  "previewOnly": false,
+  "source": "Built-in image generation using the existing local character as reference; user approved loading the preview into the DSH test plugin.",
+  "referenceSha256": "38305389188ecc9494caead9bd2b6631093de7403772d7c71e06fb1f048e0640",
+  "file": "assets/characters/dafeiyu/actions-v1.webp",
+  "sha256": "d54beb492c8daa2207b32fcc32257e65721ae0ea147e34377c2d1e1eaa764eec",
+  "dimensions": [
+    1261,
+    1247
+  ],
+  "split": [
+    630,
+    585
+  ],
+  "poses": [
+    "sleep",
+    "read",
+    "grab",
+    "touch"
+  ],
+  "normalization": {
+    "canvas": 640,
+    "alphaHeight": 426,
+    "feetY": 568,
+    "centerX": 320
+  },
+  "redistribution": "local-user-preview-only; derived from art with no confirmed public redistribution license"
+}

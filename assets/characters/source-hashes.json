@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/Betterlol/dafeiyu-sprites",
+  "reference": "https://www.bilibili.com/opus/1256007518701748240",
+  "retrievedOn": "2026-11-29",
+  "files": {
+    "assets/characters/dafeiyu/idle.png": "38305389188ecc9494caead9bd2b6631093de7403772d7c71e06fb1f048e0640",
+    "assets/characters/dafeiyu/idle.webp": "ae6c69438c6709325f9d242000f4e12f4be1c2bbcd450ed4b70b3f9273e30077",
+    "assets/characters/dafeiyu/run.webp": "5babcb6ca57abdd95a6ed0f66ef94800b0e765a67ab678ce21c52874dac3e155",
+    "assets/characters/dafeiyu/actions-v1.webp": "d54beb492c8daa2207b32fcc32257e65721ae0ea147e34377c2d1e1eaa764eec"
+  }
+}
